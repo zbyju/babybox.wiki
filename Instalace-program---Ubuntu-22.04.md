@@ -7,6 +7,7 @@
 5. Password for 'https://babybox.montel@gmail.com@github.com': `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`
 6. `cd ~/babybox/source/apps/startup/scripts/ubuntu`
 7. `./install.sh`
+8. `sudo apt-get install -y fonts-open-sans`
 
 ## Nastaveni spusteni po startu PC
 
