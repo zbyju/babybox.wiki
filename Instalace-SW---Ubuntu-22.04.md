@@ -12,7 +12,7 @@
 # npm
 
 1. `sudo apt install npm`
-2. Je potreba opravit chybu prav pro npm ([tutorial](https://docs.npmjs.com/resolving-eacces-permissions-errors-when-installing-packages-globally)
+2. Je potreba opravit chybu prav pro npm ([tutorial](https://docs.npmjs.com/resolving-eacces-permissions-errors-when-installing-packages-globally))
   - `mkdir ~/.npm-global
   - `npm config set prefix '~/.npm-global'`
   - `export PATH=~/.npm-global/bin:$PATH`
