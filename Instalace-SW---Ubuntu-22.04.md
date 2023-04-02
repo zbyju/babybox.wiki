@@ -18,6 +18,7 @@
   - `export PATH=~/.npm-global/bin:$PATH`
   - `source ~/.profile`
   - `echo "export PATH=$PATH:$(npm get prefix)/bin" >> ~/.bashrc`
+  - `echo 'export PATH=~/.npm-global/bin:$PATH' >> ~/.profile`
 
 # N
 
