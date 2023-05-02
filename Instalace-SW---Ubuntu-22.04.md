@@ -37,4 +37,10 @@
 1. [Auto Fullscreen](https://addons.mozilla.org/cs/firefox/addon/autofullscreen/)
 2. Nastaveni -> Soukromi a zabezpeceni -> Opraveni -> Automaticke prehravani -> Povolit zvuk i video -> Ulozit zmeny
 
+# Nastaveni Ubuntu
+
+1. Otevrit terminal
+2. `sudo apt-get remove update-manager` - odstraneni vyskakovaci tabulky informujici o aktualizacich
+
+
 
